@@ -16,3 +16,13 @@ Compare the scenarios to identify the sensitivity of the result to the stated as
 
 ## Limitations
 Constant covariance and two long-only assets. Volatility does not capture all downside risks. This educational example is not investment advice.
+
+## Research interpretation
+
+**Working view.** Correlation changes portfolio volatility even when weights and standalone volatilities stay fixed.
+
+**Evidence and calculation.** At 60/40 weights and 18%/7% asset volatility, changing correlation from -0.8 to +0.8 moves modeled volatility from 8.72% to 13.15%.
+
+**Counterargument.** Historical correlations can shift in stress, and volatility does not capture all tail risks.
+
+**Decision and monitoring.** Review risk contributions under stressed correlations and check concentration alongside volatility.
