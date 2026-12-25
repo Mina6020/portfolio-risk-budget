@@ -1,18 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
-<title>Portfolio risk budget</title>
-<rect width="800" height="420" rx="14" fill="#F5F8FC"/>
-<g font-family="Arial,sans-serif">
-<text x="28" y="37" font-size="23" font-weight="700" fill="#172B4D">Portfolio risk budget</text>
-<text x="28" y="63" font-size="14" fill="#475569">Illustrative scenario · Annual volatility (%)</text>
-<path d="M 90 330.0 H 760" stroke="#D5DFEA"/><text x="80" y="334.0" text-anchor="end" font-size="12" fill="#475569">0.0</text>
-<path d="M 90 285.0 H 760" stroke="#D5DFEA"/><text x="80" y="289.0" text-anchor="end" font-size="12" fill="#475569">2.6</text>
-<path d="M 90 240.0 H 760" stroke="#D5DFEA"/><text x="80" y="244.0" text-anchor="end" font-size="12" fill="#475569">5.3</text>
-<path d="M 90 195.0 H 760" stroke="#D5DFEA"/><text x="80" y="199.0" text-anchor="end" font-size="12" fill="#475569">7.9</text>
-<path d="M 90 150.0 H 760" stroke="#D5DFEA"/><text x="80" y="154.0" text-anchor="end" font-size="12" fill="#475569">10.5</text>
-<path d="M 90 105.0 H 760" stroke="#D5DFEA"/><text x="80" y="109.0" text-anchor="end" font-size="12" fill="#475569">13.1</text>
-<rect x="131.0" y="180.7" width="68" height="149.3" rx="4" fill="#087E8B"/><text x="165.0" y="357" text-anchor="middle" font-size="13" fill="#334155">-0.8</text>
-<rect x="261.0" y="158.6" width="68" height="171.4" rx="4" fill="#087E8B"/><text x="295.0" y="357" text-anchor="middle" font-size="13" fill="#334155">-0.4</text>
-<rect x="391.0" y="139.1" width="68" height="190.9" rx="4" fill="#087E8B"/><text x="425.0" y="357" text-anchor="middle" font-size="13" fill="#334155">0</text>
-<rect x="521.0" y="121.3" width="68" height="208.7" rx="4" fill="#087E8B"/><text x="555.0" y="357" text-anchor="middle" font-size="13" fill="#334155">0.4</text>
-<rect x="651.0" y="105.0" width="68" height="225.0" rx="4" fill="#087E8B"/><text x="685.0" y="357" text-anchor="middle" font-size="13" fill="#334155">0.8</text>
-<text x="28" y="399" font-size="12" fill="#64748B">Mina Li | Educational research · assumptions in README</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img"><title>Correlation and portfolio volatility</title><rect width="800" height="440" rx="16" fill="#F5F8FC"/><g font-family="Arial,sans-serif"><text x="30" y="39" font-size="23" font-weight="700" fill="#172B4D">Correlation and portfolio volatility</text><text x="30" y="65" font-size="14" fill="#475569">60/40 weights · asset volatility 18% and 7%</text><text x="30" y="91" font-size="12" fill="#475569">% annual volatility</text>
+<path d="M 105 345.0 H 740" stroke="#D5DFEA"/><text x="94" y="349.0" text-anchor="end" font-size="12" fill="#475569">0.0</text>
+<path d="M 105 300.0 H 740" stroke="#D5DFEA"/><text x="94" y="304.0" text-anchor="end" font-size="12" fill="#475569">2.6</text>
+<path d="M 105 255.0 H 740" stroke="#D5DFEA"/><text x="94" y="259.0" text-anchor="end" font-size="12" fill="#475569">5.3</text>
+<path d="M 105 210.0 H 740" stroke="#D5DFEA"/><text x="94" y="214.0" text-anchor="end" font-size="12" fill="#475569">7.9</text>
+<path d="M 105 165.0 H 740" stroke="#D5DFEA"/><text x="94" y="169.0" text-anchor="end" font-size="12" fill="#475569">10.5</text>
+<path d="M 105 120.0 H 740" stroke="#D5DFEA"/><text x="94" y="124.0" text-anchor="end" font-size="12" fill="#475569">13.1</text>
+<polyline fill="none" stroke="#087E8B" stroke-width="3" points="110.0,195.7 265.0,173.6 420.0,154.1 575.0,136.3 730.0,120.0"/>
+<circle cx="110.0" cy="195.7" r="4" fill="#087E8B"/>
+<circle cx="265.0" cy="173.6" r="4" fill="#087E8B"/>
+<circle cx="420.0" cy="154.1" r="4" fill="#087E8B"/>
+<circle cx="575.0" cy="136.3" r="4" fill="#087E8B"/>
+<circle cx="730.0" cy="120.0" r="4" fill="#087E8B"/>
+<rect x="30" y="399" width="14" height="14" rx="3" fill="#087E8B"/><text x="50" y="411" font-size="13" fill="#334155">Portfolio volatility</text>
+<text x="110.0" y="370" text-anchor="middle" font-size="12" fill="#334155">-0.8</text>
+<text x="265.0" y="370" text-anchor="middle" font-size="12" fill="#334155">-0.4</text>
+<text x="420.0" y="370" text-anchor="middle" font-size="12" fill="#334155">0</text>
+<text x="575.0" y="370" text-anchor="middle" font-size="12" fill="#334155">0.4</text>
+<text x="730.0" y="370" text-anchor="middle" font-size="12" fill="#334155">0.8</text></g></svg>
